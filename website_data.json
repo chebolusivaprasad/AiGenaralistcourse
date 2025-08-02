@@ -1,0 +1,513 @@
+{
+  "hero_section": {
+    "title": "AI Generalist Series",
+    "subtitle": "Brainovision Skill Enhancing Series (SES)",
+    "tagline": "Transforming Learners into Job-Ready AI Professionals",
+    "key_stats": [
+      {
+        "value": "6",
+        "label": "Months",
+        "icon": "📅"
+      },
+      {
+        "value": "300+",
+        "label": "College Partners",
+        "icon": "🏫"
+      },
+      {
+        "value": "₹10-20 LPA",
+        "label": "Target Salary",
+        "icon": "💰"
+      },
+      {
+        "value": "5000+",
+        "label": "Community",
+        "icon": "👥"
+      }
+    ]
+  },
+  "overview": {
+    "title": "Course Overview",
+    "features": [
+      {
+        "icon": "🎯",
+        "title": "6-Month Program",
+        "description": "Comprehensive curriculum designed for job readiness"
+      },
+      {
+        "icon": "🏫",
+        "title": "300+ Partnerships",
+        "description": "Strong network of college collaborations"
+      },
+      {
+        "icon": "💼",
+        "title": "Job-Ready Outcomes",
+        "description": "Direct path to AI/ML career opportunities"
+      },
+      {
+        "icon": "📋",
+        "title": "Portfolio Building",
+        "description": "Build a portfolio of industry-relevant projects"
+      }
+    ]
+  },
+  "market_opportunity": {
+    "title": "Market Opportunity",
+    "main_stat": {
+      "value": "22%",
+      "label": "CAGR in AI roles (2023-2030)"
+    },
+    "points": [
+      {
+        "icon": "📈",
+        "title": "Growing Demand",
+        "description": "AI professionals are in high demand across all industries"
+      },
+      {
+        "icon": "💰",
+        "title": "High Salaries",
+        "description": "AI roles offer premium compensation packages"
+      },
+      {
+        "icon": "🚀",
+        "title": "Career Growth",
+        "description": "Fast-track career advancement opportunities"
+      }
+    ]
+  },
+  "target_audience": {
+    "title": "Who Should Join?",
+    "groups": [
+      {
+        "icon": "🎓",
+        "title": "Final-Year Students",
+        "description": "Ready to transition from academic learning to industry skills"
+      },
+      {
+        "icon": "👨‍💼",
+        "title": "Early-Career Professionals",
+        "description": "Looking to pivot into the AI/ML domain"
+      },
+      {
+        "icon": "💻",
+        "title": "Tech Enthusiasts",
+        "description": "Passionate about AI and want to build expertise"
+      },
+      {
+        "icon": "🔄",
+        "title": "Career Switchers",
+        "description": "Professionals from other domains seeking AI opportunities"
+      }
+    ]
+  },
+  "learning_philosophy": {
+    "title": "Our Learning Philosophy",
+    "quote": "Don't just learn AI. Build, deploy, and solve real problems",
+    "principles": [
+      {
+        "icon": "🛠️",
+        "title": "Hands-on Approach",
+        "description": "Learn by building real projects from day one"
+      },
+      {
+        "icon": "🌍",
+        "title": "Real-World Applications",
+        "description": "Work on industry-relevant problems and use cases"
+      },
+      {
+        "icon": "⚡",
+        "title": "Theory + Practice",
+        "description": "Theory backed by immediate practical implementation"
+      }
+    ]
+  },
+  "curriculum": {
+    "title": "6-Month Learning Journey",
+    "months": [
+      {
+        "month": 1,
+        "title": "Python for Data Science",
+        "subtitle": "Foundation building",
+        "hours": 120,
+        "color": "#3B82F6",
+        "topics": [
+          "Python Programming Fundamentals",
+          "NumPy for Numerical Computing",
+          "Pandas for Data Manipulation",
+          "Matplotlib & Data Visualization",
+          "Data Analysis Techniques"
+        ],
+        "tools": [
+          "Python",
+          "Jupyter",
+          "NumPy",
+          "Pandas",
+          "Matplotlib"
+        ],
+        "outcome": "Data Analyst Trainee, Junior Data Scientist",
+        "salary": "₹3-5 LPA"
+      },
+      {
+        "month": 2,
+        "title": "Machine Learning",
+        "subtitle": "Core ML concepts",
+        "hours": 140,
+        "color": "#10B981",
+        "topics": [
+          "Supervised Learning Algorithms",
+          "Unsupervised Learning Techniques",
+          "Scikit-learn Framework",
+          "Model Validation & Evaluation",
+          "Feature Engineering"
+        ],
+        "tools": [
+          "Scikit-learn",
+          "XGBoost",
+          "Random Forest",
+          "SVM"
+        ],
+        "outcome": "Data Analyst, ML Engineer, AI Developer",
+        "salary": "₹4-6 LPA"
+      },
+      {
+        "month": 3,
+        "title": "Deep Learning",
+        "subtitle": "Neural networks",
+        "hours": 160,
+        "color": "#8B5CF6",
+        "topics": [
+          "Neural Network Fundamentals",
+          "Convolutional Neural Networks (CNNs)",
+          "Recurrent Neural Networks (RNNs)",
+          "TensorFlow & Keras",
+          "Deep Learning Optimization"
+        ],
+        "tools": [
+          "TensorFlow",
+          "Keras",
+          "PyTorch",
+          "GPU Computing"
+        ],
+        "outcome": "Senior ML Engineer, AI Architect",
+        "salary": "₅-8 LPA"
+      },
+      {
+        "month": 4,
+        "title": "Computer Vision & NLP",
+        "subtitle": "Advanced AI",
+        "hours": 180,
+        "color": "#F59E0B",
+        "topics": [
+          "OpenCV for Computer Vision",
+          "Object Detection with YOLOv8",
+          "Transformer Models",
+          "Natural Language Processing",
+          "Image Processing Techniques"
+        ],
+        "tools": [
+          "OpenCV",
+          "YOLO",
+          "Transformers",
+          "spaCy",
+          "NLTK"
+        ],
+        "outcome": "Principal Engineer, AI Consultant",
+        "salary": "₹6-10 LPA"
+      },
+      {
+        "month": 5,
+        "title": "MLOps & Production",
+        "subtitle": "Production systems",
+        "hours": 160,
+        "color": "#EF4444",
+        "topics": [
+          "Model Deployment Strategies",
+          "Docker & Containerization",
+          "CI/CD for ML Models",
+          "Model Monitoring",
+          "Cloud Platforms (AWS/GCP)"
+        ],
+        "tools": [
+          "Docker",
+          "Kubernetes",
+          "AWS",
+          "MLflow",
+          "DVC"
+        ],
+        "outcome": "Senior ML Engineer, DevOps Engineer",
+        "salary": "₹8-12 LPA"
+      },
+      {
+        "month": 6,
+        "title": "Generative AI & LLMs",
+        "subtitle": "Cutting-edge AI",
+        "hours": 200,
+        "color": "#06B6D4",
+        "topics": [
+          "Large Language Models",
+          "Prompt Engineering",
+          "Fine-tuning Techniques",
+          "RAG Systems",
+          "AI Agent Development"
+        ],
+        "tools": [
+          "OpenAI",
+          "Hugging Face",
+          "LangChain",
+          "Vector DBs"
+        ],
+        "outcome": "AI Research Engineer, LLM Specialist",
+        "salary": "₹10-20 LPA"
+      }
+    ]
+  },
+  "workshops": {
+    "title": "Industry Workshops",
+    "description": "Specialized sessions on emerging AI technologies and industry trends",
+    "workshops": [
+      {
+        "icon": "🏆",
+        "title": "Coding Competitions",
+        "description": "Regular coding competitions to test and showcase your skills"
+      },
+      {
+        "icon": "🤝",
+        "title": "Peer Networking",
+        "description": "Network with peers from leading educational institutions"
+      },
+      {
+        "icon": "👨‍🏫",
+        "title": "Mentorship",
+        "description": "Direct guidance from experienced AI professionals"
+      }
+    ]
+  },
+  "career_progression": {
+    "title": "Career Progression Path",
+    "levels": [
+      {
+        "level": "Entry Level",
+        "roles": "Data Analyst Trainee, Junior Data Scientist",
+        "salary": "₹3-5 LPA",
+        "color": "#10B981"
+      },
+      {
+        "level": "Mid Level",
+        "roles": "Data Analyst, ML Engineer, AI Developer",
+        "salary": "₹5-8 LPA",
+        "color": "#F59E0B"
+      },
+      {
+        "level": "Senior Level",
+        "roles": "Senior ML Engineer, AI Architect",
+        "salary": "₹8-15 LPA",
+        "color": "#3B82F6"
+      },
+      {
+        "level": "Expert Level",
+        "roles": "Principal Engineer, AI Consultant",
+        "salary": "₹15-25 LPA",
+        "color": "#8B5CF6"
+      }
+    ]
+  },
+  "partnerships": {
+    "title": "Industry Partnerships",
+    "stats": {
+      "colleges": "300+",
+      "companies": "100+",
+      "startups": "50+"
+    },
+    "categories": [
+      {
+        "title": "Top Tier Companies",
+        "companies": [
+          "Google",
+          "Microsoft",
+          "Amazon",
+          "Meta",
+          "Netflix",
+          "Uber"
+        ]
+      },
+      {
+        "title": "Growing Startups",
+        "companies": [
+          "Razorpay",
+          "CRED",
+          "Swiggy",
+          "Zomato",
+          "Paytm",
+          "Flipkart"
+        ]
+      },
+      {
+        "title": "Service Companies",
+        "companies": [
+          "TCS",
+          "Infosys",
+          "Wipro",
+          "Accenture",
+          "Cognizant",
+          "HCL"
+        ]
+      }
+    ],
+    "startup_hiring": {
+      "stat": "AI/ML focused startups actively hiring our graduates"
+    }
+  },
+  "success_metrics": {
+    "title": "Success Metrics",
+    "metrics": [
+      {
+        "number": "95%",
+        "label": "Job Placement Rate",
+        "description": "Successful job placements within 6 months of course completion",
+        "color": "#10B981"
+      },
+      {
+        "number": "₹12L",
+        "label": "Average Package",
+        "description": "Competitive compensation packages for our graduates",
+        "color": "#3B82F6"
+      },
+      {
+        "number": "85%",
+        "label": "Interview Success",
+        "description": "High success rate in technical interviews and assessments",
+        "color": "#F59E0B"
+      },
+      {
+        "number": "20+",
+        "label": "Portfolio Projects",
+        "description": "Comprehensive project portfolio showcasing real-world skills",
+        "color": "#8B5CF6"
+      }
+    ]
+  },
+  "certifications": {
+    "title": "Certifications & Recognition",
+    "certifications": [
+      {
+        "icon": "🏆",
+        "title": "Course Completion Certificate",
+        "description": "Official recognition of successful program completion"
+      },
+      {
+        "icon": "🎖️",
+        "title": "Industry Certification",
+        "description": "Industry-recognized credential for AI professionals"
+      },
+      {
+        "icon": "📜",
+        "title": "Skill Badges",
+        "description": "Skill-based badges for specific competencies"
+      },
+      {
+        "icon": "💼",
+        "title": "Portfolio Showcase",
+        "description": "Professional portfolio highlighting your project achievements"
+      }
+    ]
+  },
+  "support": {
+    "title": "Ongoing Support",
+    "features": [
+      {
+        "icon": "📚",
+        "title": "Lifetime Learning",
+        "description": "Access to latest curriculum updates and industry trends"
+      },
+      {
+        "icon": "👥",
+        "title": "Community Access",
+        "description": "Connect with 5000+ AI professionals in our community"
+      },
+      {
+        "icon": "💼",
+        "title": "Career Support",
+        "description": "Resume building, interview prep, and job placement assistance"
+      },
+      {
+        "icon": "🌐",
+        "title": "24/7 Platform",
+        "description": "24/7 access to our thriving AI community platform"
+      }
+    ]
+  },
+  "enrollment": {
+    "title": "Ready to Transform Your Career?",
+    "steps": [
+      {
+        "number": 1,
+        "title": "Apply Now",
+        "description": "Submit your application and join the next cohort"
+      },
+      {
+        "number": 2,
+        "title": "Start Learning",
+        "description": "Begin your 6-month journey to AI expertise"
+      },
+      {
+        "number": 3,
+        "title": "Land Your Dream Job",
+        "description": "Land your dream AI/ML job with our support"
+      }
+    ],
+    "contact": {
+      "email": "contact@brainovision.com",
+      "phone": "+91-XXXX-XXXXXX"
+    }
+  },
+  "tools_technologies": {
+    "title": "Tools & Technologies",
+    "categories": [
+      {
+        "category": "Programming Languages",
+        "tools": [
+          "Python",
+          "R",
+          "SQL",
+          "JavaScript"
+        ]
+      },
+      {
+        "category": "ML Frameworks",
+        "tools": [
+          "TensorFlow",
+          "PyTorch",
+          "Scikit-learn",
+          "Keras"
+        ]
+      },
+      {
+        "category": "Data Tools",
+        "tools": [
+          "Pandas",
+          "NumPy",
+          "Matplotlib",
+          "Seaborn"
+        ]
+      },
+      {
+        "category": "Cloud Platforms",
+        "tools": [
+          "AWS",
+          "Google Cloud",
+          "Azure",
+          "Docker"
+        ]
+      },
+      {
+        "category": "Specialized Tools",
+        "tools": [
+          "OpenCV",
+          "NLTK",
+          "Hugging Face",
+          "LangChain"
+        ]
+      }
+    ]
+  }
+}
